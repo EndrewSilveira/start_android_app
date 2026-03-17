@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Start App</string>
+    <string name="new_and_trending">New and trending</string>
+    <string name="menu">Menu</string>
+    <string name="something_went_wrong_try_again">Something went wrong! Try again.</string>
+    <string name="reload">Reload</string>
+    <string name="last_30_days">Last 30 Days</string>
+    <string name="platforms">Platforms</string>
+    <string name="rating">Rating</string>
+    <string name="reviews">Reviews</string>
+    <string name="five_decimal">5</string>
+    <string name="description">Description</string>
+    <string name="tags">Tags</string>
+    <string name="genres">Genres</string>
+    <string name="release_date">Release date</string>
+    <string name="publisher">Publisher</string>
+    <string name="developer">Developer</string>
+    <string name="age_rating">Age rating</string>
+    <string name="release_date_placeholder">TBA</string>
+    <string name="publisher_placeholder">Unknown</string>
+    <string name="developer_placeholder">Unknown</string>
+    <string name="age_rating_placeholder">Not informed</string>
+    <string name="this_week">This week</string>
+    <string name="next_week">Next week</string>
+    <string name="last_month">Last month</string>
+    <string name="popular_last_year">Popular last year</string>
+    <string name="all_time_top_250">All time top 250</string>
+    <string name="best_of_the_year">Best of the year</string>
+    <string name="by_date">By date</string>
+
+</resources>
